@@ -113,11 +113,3 @@ Encoder (entrada simulada): Thinking Machines
 Decoder (geracao auto-regressiva):
 <START> <EOS>
 ```
-
-## Observacoes importantes (por que pode parar rapido)
-
-- Este Lab 4 **nao treina** o modelo; ele so executa o "forward" e a **inferencia auto-regressiva** com **pesos aleatorios**.
-- Para facilitar a demonstracao do loop, existe um pequeno vies (`bias`) para favorecer o token `<EOS>` no vocabulario toy. Por isso, e normal o Decoder gerar uma frase curta (por exemplo, `<START> <EOS>`).
-
-Se voce quiser que a geracao dure mais, o caminho tipico seria: reduzir esse vies, aumentar `max_steps` ou ajustar a inicializacao dos pesos.
-
